@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Селектори CSS, специфічність селекторів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <p>Селектор p застосовується до всіх тегів p, вага 1</p>
+
+    <div class="box">Селектор .box застосовується до елементів з класом box, вага 10</div>
+
+    <div id="main-block">Селектор #main-block застосовується до елемента з id main-block, вага 100</div>
+
+    <div title="info">Селектор [title] застосовується до елементів з атрибутом title, вага 10</div>
+
+    <div class="section-box">
+        <span>Селектор div.section-box span застосовується до тегів span, вкладених у div з класом section-box,
+            вага 12</span>
+    </div>
+
+    <div>
+        <h2>Селектор div > h2 застосовується до тегів h2, які є прямими дочірніми елементами div, вага 2</h2>
+    </div>
+
+    <h3 class="subtitle">Селектор h3.subtitle застосовується до тегів h3 з класом subtitle, вага 11</h3>
+
+    <p class="text" data-color="green">Селектор p.text[data-color] застосовується до тегів p з класом text і атрибутом
+        data-color, вага 21</p>
+
+    <div id="article">
+        <p>Селектор div#article p застосовується до тегів p, вкладених у div з id article, вага 102</p>
+    </div>
+
+    <div class="card">
+        <p class="card-text" data-status="active">Селектор div.card > p.card-text[data-status] застосовується до прямого
+            дочірнього p з класом card-text і атрибутом data-status всередині div з класом card, вага 32</p>
+    </div>
+
+    <div id="header" class="main">
+        Селектор div#header.main застосовується до div з id header і класом main, вага 111
+    </div>
+
+    <input class="input-field" type="text"
+        value="Селектор input.input-field[type='text'] застосовується до тегів input з класом input-field і атрибутом type='text', вага 21">
+
+    <div class="container">
+        <p data-role="user">Селектор div.container p[data-role] застосовується до тегів p з атрибутом data-role,
+            вкладених у div з класом container, вага 22</p>
+    </div>
+
+    <ul id="menu">
+        <li>Селектор #menu > li застосовується до тегів li, які є прямими дочірніми елементами елемента з id menu, вага
+            101</li>
+    </ul>
+
+    <div class="article">
+        <div class="content">
+            <p>Селектор div.article div.content p застосовується до тегів p, вкладених у div з класом content, який
+                у свою чергу вкладений у div з класом article, вага 23</p>
+        </div>
+    </div>
+
+    <div id="app" class="container">
+        <ul class="list">
+            <li class="item" data-active="true">
+                Селектор div#app.container > ul.list li.item[data-active] застосовується до тегів li з класом item і
+                атрибутом data-active, вкладених у ul з класом list, який є прямим дочірнім елементом div з id app і
+                класом container, вага 143
+            </li>
+        </ul>
+    </div>
+</body>
+
+</html>

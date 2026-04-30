@@ -1,0 +1,67 @@
+p {
+    background-color: lightblue;
+}
+
+.box {
+    background-color: lightgreen;
+}
+
+#main-block {
+    background-color: lightcoral;
+}
+
+[title] {
+    background-color: khaki;
+}
+
+div.section-box span {
+    background-color: plum;
+}
+
+div>h2 {
+    background-color: orange;
+}
+
+h3.subtitle {
+    background-color: pink;
+}
+
+p.text[data-color] {
+    background-color: mediumaquamarine;
+}
+
+div#article p {
+    background-color: lightsalmon;
+}
+
+div.card>p.card-text[data-status] {
+    background-color: lightseagreen;
+}
+
+div#header.main {
+    background-color: lightgray;
+}
+
+
+input.input-field[type="text"] {
+    background-color: lightyellow;
+    margin-top: 20px;
+    display: block;
+    width: 100%;
+}
+
+div.container p[data-role] {
+    background-color: lightcyan;
+}
+
+#menu>li {
+    background-color: burlywood;
+}
+
+div.article div.content p {
+    background-color: turquoise;
+}
+
+div#app.container>ul.list li.item[data-active] {
+    background-color: magenta;
+}
