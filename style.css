@@ -12,6 +12,37 @@ body {
     padding: 20px;
 }
 
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+p,
+div,
+h2,
+h3,
+input,
+li {
+    margin-bottom: 15px;
+}
+
+.page-header {
+    max-width: 1000px;
+    margin: 0 auto 30px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+.page-footer {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    text-align: center;
+}
+
 p {
     background-color: lightblue;
 }
