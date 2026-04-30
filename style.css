@@ -110,3 +110,35 @@ div.article div.content p {
 div#app.container>ul.list li.item[data-active] {
     background-color: magenta;
 }
+
+/* Hover эффекты */
+.box:hover {
+    background-color: greenyellow;
+}
+
+#main-block:hover {
+    background-color: red;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* Плавная анимация */
+div,
+p,
+.card {
+    transition: all 0.3s ease;
+}
+
+/* Фокус на input */
+input.input-field:focus {
+    outline: 2px solid blue;
+    background-color: #fff;
+}
+
+/* Активный элемент списка */
+#menu>li:hover {
+    background-color: orange;
+    cursor: pointer;
+}
